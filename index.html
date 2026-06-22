@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy 23rd Birthday Maliha ❤️</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:linear-gradient(-45deg,#ff4d6d,#ff8fab,#ffc2d1,#ff758f);
+background-size:400% 400%;
+animation:bg 12s ease infinite;
+color:white;
+overflow-x:hidden;
+}
+
+@keyframes bg{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+.container{
+max-width:1100px;
+margin:auto;
+padding:20px;
+text-align:center;
+}
+
+.hero{
+padding:80px 20px;
+}
+
+.hero h1{
+font-size:4rem;
+text-shadow:0 0 20px white;
+}
+
+.hero p{
+margin-top:15px;
+font-size:1.3rem;
+}
+
+.glass{
+background:rgba(255,255,255,.15);
+backdrop-filter:blur(12px);
+border-radius:25px;
+padding:25px;
+margin:20px 0;
+}
+
+.btn{
+padding:15px 35px;
+border:none;
+border-radius:50px;
+background:white;
+color:#ff3366;
+font-size:18px;
+font-weight:bold;
+cursor:pointer;
+margin-top:20px;
+transition:.3s;
+}
+
+.btn:hover{
+transform:scale(1.08);
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:15px;
+margin-top:25px;
+}
+
+.gallery img{
+width:100%;
+height:300px;
+object-fit:cover;
+border-radius:20px;
+border:4px solid white;
+transition:.4s;
+}
+
+.gallery img:hover{
+transform:scale(1.05);
+}
+
+.reasons{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:15px;
+margin-top:20px;
+}
+
+.reason{
+background:rgba(255,255,255,.12);
+padding:15px;
+border-radius:15px;
+}
+
+.popup{
+position:fixed;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+width:90%;
+max-width:650px;
+background:white;
+color:#ff3366;
+padding:30px;
+border-radius:25px;
+display:none;
+z-index:9999;
+box-shadow:0 0 40px rgba(0,0,0,.3);
+}
+
+.close{
+background:#ff3366;
+color:white;
+margin-top:15px;
+}
+
+.heart{
+position:fixed;
+pointer-events:none;
+animation:float 8s linear infinite;
+}
+
+@keyframes float{
+from{
+transform:translateY(100vh);
+opacity:1;
+}
+to{
+transform:translateY(-100px);
+opacity:0;
+}
+}
+
+.confetti{
+position:fixed;
+width:10px;
+height:10px;
+animation:fall 5s linear infinite;
+}
+
+@keyframes fall{
+from{
+transform:translateY(-50px) rotate(0deg);
+}
+to{
+transform:translateY(110vh) rotate(720deg);
+}
+}
+
+footer{
+padding:40px;
+font-size:1.2rem;
+}
+
+#timer{
+font-size:1.5rem;
+font-weight:bold;
+margin-top:15px;
+}
+</style>
+</head>
+<body>
+
+<audio autoplay loop>
+<source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<div class="container">
+
+<section class="hero">
+<h1>🎂 Happy 23rd Birthday Maliha ❤️</h1>
+
+<p>
+To The Most Beautiful Girl In My World 🌹
+</p>
+
+<div id="timer">
+❤️ Forever Together ❤️
+</div>
+</section>
+
+<div class="glass">
+<h2>💖 My Message For You</h2>
+
+<p style="margin-top:15px; line-height:1.8;">
+Meri Pyari Maliha ❤️,
+
+Aaj tum 23 saal ki ho gayi ho. 🎉
+
+Tum meri zindagi ki sab se khoobsurat muskurahat ho.
+Tumhari khushi meri dua hai aur tumhara saath meri sab se badi khushnaseebi.
+
+Allah tumhari zindagi ko khushiyon, mohabbat aur kamyabi se bhar de.
+
+Happy 23rd Birthday Meri Jaan. ❤️🎂✨
+</p>
+
+<button class="btn" onclick="openLetter()">
+💌 Open Love Letter
+</button>
+</div>
+
+<div class="glass">
+<h2>📸 My Beautiful Maliha ❤️</h2>
+
+<div class="gallery">
+<img src="images/maliha1.jpg">
+<img src="images/maliha2.jpg">
+<img src="images/maliha3.jpg">
+<img src="images/maliha4.jpg">
+</div>
+</div>
+
+<div class="glass">
+<h2>❤️ 23 Reasons Why I Love You ❤️</h2>
+
+<div class="reasons">
+
+<div class="reason">1. Your beautiful smile 😊</div>
+<div class="reason">2. Your caring nature 💖</div>
+<div class="reason">3. Your kindness 🌹</div>
+<div class="reason">4. Your honesty ❤️</div>
+<div class="reason">5. Your voice 🎶</div>
+<div class="reason">6. Your laugh 😍</div>
+<div class="reason">7. Your loyalty 🤍</div>
+<div class="reason">8. Your support 🌸</div>
+<div class="reason">9. Your confidence ✨</div>
+<div class="reason">10. Your heart 💕</div>
+<div class="reason">11. Your style 👑</div>
+<div class="reason">12. Your patience 🌷</div>
+<div class="reason">13. Your respect ❤️</div>
+<div class="reason">14. Your intelligence 📚</div>
+<div class="reason">15. Your positivity ☀️</div>
+<div class="reason">16. Your understanding 🤗</div>
+<div class="reason">17. Your sweetness 🍫</div>
+<div class="reason">18. Your trust 💎</div>
+<div class="reason">19. Your beauty 🌹</div>
+<div class="reason">20. Your hugs 🤍</div>
+<div class="reason">21. Your love ❤️</div>
+<div class="reason">22. Everything about you ✨</div>
+<div class="reason">23. Because you're Maliha 💕</div>
+
+</div>
+</div>
+
+<div class="glass">
+<h2>🌹 From</h2>
+<h1 style="font-size:3rem;">Asad Laghari ❤️</h1>
+</div>
+
+</div>
+
+<div class="popup" id="letter">
+
+<h2>💌 A Letter For Maliha</h2>
+
+<p style="line-height:1.8">
+
+Dear Maliha ❤️,
+
+Aaj tumhare 23th birthday par main tumhein yeh batana chahta hoon ke tum meri zindagi ki sab se khoobsurat khushi ho.
+
+Tumhari muskurahat mera sukoon hai.
+Tumhari awaaz meri favourite melody hai.
+Tumhara saath meri sab se qeemti daulat hai.
+
+Main dua karta hoon ke Allah tumhein hamesha khush rakhe aur hamari mohabbat ko hamesha salamat rakhe. ❤️
+
+Happy Birthday Meri Jaan. 🎂✨
+
+Forever Yours ❤️
+
+<b>Asad Laghari</b>
+
+</p>
+
+<button class="btn close" onclick="closeLetter()">
+Close ❤️
+</button>
+
+</div>
+
+<footer>
+❤️ Made With Endless Love By Asad Laghari For Maliha ❤️
+</footer>
+
+<script>
+
+function openLetter(){
+document.getElementById("letter").style.display="block";
+}
+
+function closeLetter(){
+document.getElementById("letter").style.display="none";
+}
+
+setInterval(()=>{
+let heart=document.createElement("div");
+heart.className="heart";
+heart.innerHTML="❤️";
+heart.style.left=Math.random()*100+"vw";
+heart.style.fontSize=(20+Math.random()*30)+"px";
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},8000);
+
+},250);
+
+setInterval(()=>{
+let c=document.createElement("div");
+c.className="confetti";
+c.style.left=Math.random()*100+"vw";
+
+let colors=["#fff","#ff0","#0ff","#0f0","#f0f","#ff69b4"];
+
+c.style.background=
+colors[Math.floor(Math.random()*colors.length)];
+
+document.body.appendChild(c);
+
+setTimeout(()=>{
+c.remove();
+},5000);
+
+},120);
+
+</script>
+
+</body>
+</html>
